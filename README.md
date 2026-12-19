@@ -1,4 +1,4 @@
-### Hi, I'm Yelsew
+### Hi, I'm Wesley
 
 Building modular, self-hosted AI agent workflows, declarative Linux infrastructure.
 
